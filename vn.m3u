@@ -1,135 +1,147 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="VTV2" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/wsGfzHfQ3X-VTV2_150x902_1675158864.webp" group-title="Kênh VTV", VTV2
-https://vtv-live-push-token.akamaized.net/hls/live/vtv2/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv2/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv2/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV3" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/CdRY72yyYM-VTV3_150x902_1675158867.webp" group-title="Kênh VTV", VTV3
-https://vtv-live-push-token.akamaized.net/hls/live/vtv3/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv3/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv3/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV4" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/yeTe3P1zHQ-VTV4_150x901_1675158857.webp" group-title="Kênh VTV", VTV4
-https://vtv-live-push-token.akamaized.net/hls/live/vtv4/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv4/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv4/free/master.m3u8
 #EXTINF:-1 tvg-id="VIETNAM TODAY" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/jB8l5q3XSV-vvcemcZDle-VIETNAMTODAY-KENHVTVgo-150x90copy.webp" group-title="Kênh VTV", VIETNAM TODAY
-https://vtv-live-push-token.akamaized.net/hls/live/vietnamtoday/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vietnamtoday/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vietnamtoday/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV5" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/nM9CmwiNs9-VTV5_150x901_1675158859.webp" group-title="Kênh VTV", VTV5
-https://vtv-live-push-token.akamaized.net/hls/live/vtv5/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv5/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv5/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV5 Tây Nam Bộ" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/nDvdG31fLr-vtv5tnb_rame2608629831.webp" group-title="Kênh VTV", VTV5 Tây Nam Bộ
-https://vtv-live-push-token.akamaized.net/hls/live/vtv5tnb/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv5tnb/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv5tnb/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV5 Tây Nguyên" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/XZcUU5LOzx-vtv5-tay-nguyen1.webp" group-title="Kênh VTV", VTV5 Tây Nguyên
-https://vtv-live-push-token.akamaized.net/hls/live/vtv5tn/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv5tn/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv5tn/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV6" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090513/IGO948n4gN-lzF62BWKgW-VTV6-LOGO-KENHVTVgo-150x90.webp" group-title="Kênh VTV", VTV6
-https://vtv-live-push-token.akamaized.net/hls/live/vtv6/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv6/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv6/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV7" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/u5Pno75nz3-VTV7_150x901_1675158864.webp" group-title="Kênh VTV", VTV7
-https://vtv-live-push-token.akamaized.net/hls/live/vtv7/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv7/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv7/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV8" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090514/WpJZeDfIka-VTV8_150x90_v2.webp" group-title="Kênh VTV", VTV8
-https://vtv-live-push-token.akamaized.net/hls/live/vtv8/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv8/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv8/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV9" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090512/kodgiwkR8o-VTV9_150x901_16751588661.webp" group-title="Kênh VTV", VTV9
-https://vtv-live-push-token.akamaized.net/hls/live/vtv9/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv9/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv9/free/master.m3u8
 #EXTINF:-1 tvg-id="VTV10" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260905/2026090514/4UgYkavdaH-9JSImeokNB-VTV10-THUMBNAIL-KENH-VTVgo-150x90.webp" group-title="Kênh VTV", VTV10
-https://vtv-live-push-token.akamaized.net/hls/live/vtv10/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtv10/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtv10/free/master.m3u8
 #EXTINF:-1 tvg-id="Truyền hình Công an Nhân dân" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/logo/AnNinhTVHD_150x902_1675158868.webp" group-title="Kênh VTV", Truyền hình Công an Nhân dân
-https://vtv-live-push-token.akamaized.net/hls/live/truyenhcand/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/truyenhcand/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/truyenhcand/free/master.m3u8
 #EXTINF:-1 tvg-id="Truyền hình Quốc phòng Việt Nam" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/logo/QPVN_150x902_1675158863.webp" group-title="Kênh VTV", Truyền hình Quốc phòng Việt Nam
-https://vtv-live-push-token.akamaized.net/hls/live/truyenhqpvn/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/truyenhqpvn/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/truyenhqpvn/free/master.m3u8
 #EXTINF:-1 tvg-id="ON Sports" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20250424/2025042413/Logo_ONSPORTSHD_150x906_1675158868.webp" group-title="ONE VTV Sport", ON Sports
-https://vtv-live-push-token.akamaized.net/hls/live/ons/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/ons/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/ons/free/master.m3u8
 #EXTINF:-1 tvg-id="ON Sport News" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20250424/2025042413/Logo_ONSPORTSNEWS_150x904_1675158858.webp" group-title="ONE VTV Sport", ON Sport News
-https://vtv-live-push-token.akamaized.net/hls/live/onsn/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/onsn/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/onsn/free/master.m3u8
 #EXTINF:-1 tvg-id="ON Sport+" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20260130/2026013014/BMdgtU8SSh-onsportscongmoi1.webp" group-title="ONE VTV Sport", ON Sport+
-https://vtv-live-push-token.akamaized.net/hls/live/ons/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/ons/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/ons/free/master.m3u8
 #EXTINF:-1 tvg-id="ON Football" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20250424/2025042413/Logo_ONFOOTBALLHD_150x901_16751588632.webp" group-title="ONE VTV Sport", ON Football
-https://vtv-live-push-token.akamaized.net/hls/live/onf/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/onf/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/onf/free/master.m3u8
 #EXTINF:-1 tvg-id="ON Golf" tvg-logo="https://vtvgo-assets.vtvdigital.vn/assets/images/v2/channel/20250424/2025042414/Logo_ONGOLF_150x903_1675158871.webp" group-title="ONE VTV Sport", ON Golf
-https://vtv-live-push-token.akamaized.net/hls/live/ong/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/ong/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/ong/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 1 - Vie Giải Trí HD" tvg-logo="https://img-evg1.tv360.vn/image1/2024/01/02/23/1704211446236/d1503bd3566e_480_270.png" group-title="Kênh VTV Cab", VTVcab 1 - Vie Giải Trí HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab1vgth/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab1vgth/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab1vgth/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 2 - Phim Việt HD" tvg-logo="https://img-evg1.tv360.vn/image1/2021/09/07/16/1631007494845/516efb158133_480_270.png" group-title="Kênh VTV Cab", VTVcab 2 - Phim Việt HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab2pvh/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab2pvh/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab2pvh/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab10 - On Cine HD" tvg-logo="https://img-evg1.tv360.vn/image1/2021/09/07/17/1631009339636/95e9bc61877c_480_270.png" group-title="Kênh VTV Cab", VTVcab10 - On Cine HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab10och/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab10och/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab10och/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab19 – Vie Dramas" tvg-logo="https://img-evg1.tv360.vn/image1/2024/01/03/07/1704241415128/050934936855_480_270.png" group-title="Kênh VTV Cab", VTVcab19 – Vie Dramas
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab19–vd/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab19–vd/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab19–vd/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 8 Bibi SD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/08/1689731979485/df22eff3c261_480_270.png" group-title="Kênh VTV Cab", VTVcab 8 Bibi SD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab8bs/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab8bs/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab8bs/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 21- Cartoon Kids HD" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/21/14/1753083917555/313a5cc8943c_480_270.png" group-title="Kênh VTV Cab", VTVcab 21- Cartoon Kids HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab21ckh/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab21ckh/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab21ckh/free/master.m3u8
 #EXTINF:-1 tvg-id="Vtvcab 4 – On Movies" tvg-logo="https://img-evg1.tv360.vn/image1/2023/02/16/16/1676540062912/f21d4df5b545_480_270.png" group-title="Kênh VTV Cab", Vtvcab 4 – On Movies
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab4–om/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab4–om/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab4–om/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 5 - E Channel HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/15/1689755306897/935d4d4cde0d_480_270.png" group-title="Kênh VTV Cab", VTVcab 5 - E Channel HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab5ech/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab5ech/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab5ech/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 12 - StyleTV HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732221934/7138a2e2ade1_480_270.png" group-title="Kênh VTV Cab", VTVcab 12 - StyleTV HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab12sh/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab12sh/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab12sh/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab15 – On Music" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/20/10/1689822524259/0f3a4d1ebfaf_480_270.png" group-title="Kênh VTV Cab", VTVcab15 – On Music
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab15–om/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab15–om/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab15–om/free/master.m3u8
 #EXTINF:-1 tvg-id="Vtvcab17 – Trending TV" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/16/1689759248732/ebe66c03d7f6_480_270.png" group-title="Kênh VTV Cab", Vtvcab17 – Trending TV
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab17–tt/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab17–tt/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab17–tt/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 20 - V Family HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732486538/904f55c861b5_480_270.png" group-title="Kênh VTV Cab", VTVcab 20 - V Family HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab20vfh/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab20vfh/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab20vfh/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 22 - Life TV HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732652862/f124f55c3587_480_270.png" group-title="Kênh VTV Cab", VTVcab 22 - Life TV HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab22lth/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab22lth/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab22lth/free/master.m3u8
 #EXTINF:-1 tvg-id="VTVcab 9 - InfoTV HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732099410/a13853e5de55_480_270.png" group-title="Kênh VTV Cab", VTVcab 9 - InfoTV HD
-https://vtv-live-push-token.akamaized.net/hls/live/vtvcab9ih/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/vtvcab9ih/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/vtvcab9ih/free/master.m3u8
 #EXTINF:-1 tvg-id="O2TV" tvg-logo="https://img-evg1.tv360.vn/image1/2024/08/06/23/1722961565788/ba3ae8e7865d_480_270.png" group-title="Kênh VTV Cab", O2TV
-https://vtv-live-push-token.akamaized.net/hls/live/o2tv/vtv1/playlist.m3u8?hdnts=exp=1797810817~acl=/hls/live/o2tv/vtv1/*~hmac=7790ec386e0a66e2b31f5d53e9f058d316ffca3cd34ea8bb4f05d8017d6c5ca3
+https://vtvgolive-vtv02.vtvdigital.vn/dUGzRBwo8p3Wol8jZn_49g/1798137432/hls/vtv/live/o2tv/free/master.m3u8
+#EXTINF:-1 tvg-id="VTVcab 16 - On Football HD" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh VTV Cab", VTVcab 16 - On Football HD
+# Lỗi: Lỗi toàn tập | Link test: https://tv360.vn/tv/vtvcab-16-hd?ch=174&col=3&sect=LIVE&page=home_live
+#EXTINF:-1 tvg-id="VTVcab 3 - On Sports" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh VTV Cab", VTVcab 3 - On Sports
+# Lỗi: Lỗi toàn tập | Link test: https://tv360.vn/tv/vtvcab-3-on-sports?ch=173&col=3&sect=LIVE&page=home_live
+#EXTINF:-1 tvg-id="VTVcab 18 - On Sports News" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh VTV Cab", VTVcab 18 - On Sports News
+# Lỗi: Lỗi toàn tập | Link test: https://tv360.vn/tv/vtvcab-18-on-sports-news?ch=170&col=3&sect=LIVE&page=home_live
+#EXTINF:-1 tvg-id="VTVcab 23 - Golf Channel" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh VTV Cab", VTVcab 23 - Golf Channel
+# Lỗi: Lỗi toàn tập | Link test: https://tv360.vn/tv/vtvcab-23-golf-channel?ch=169&col=3&sect=LIVE&page=home_live
+#EXTINF:-1 tvg-id="VTVcab 6 - On Sports +" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh VTV Cab", VTVcab 6 - On Sports +
+# Lỗi: Lỗi toàn tập | Link test: https://tv360.vn/tv/vtvcab-6-on-sports?ch=183&col=3&sect=LIVE&page=home_live
 #EXTINF:-1 tvg-id="VTVcab 1 - Vie Giải Trí HD" tvg-logo="https://img-evg1.tv360.vn/image1/2024/01/02/23/1704211446236/d1503bd3566e_480_270.png" group-title="Kênh VTV Cab", VTVcab 1 - Vie Giải Trí HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/211/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2MjksInVyaSI6Ii9icGstdHYvMjExL291dHB1dC9pbmRleC5tM3U4In0.vSEZoRyE6skvXj5Tg_NmBJ9sALeKn8OUPi4L5-sR4PM&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 2 - Phim Việt HD" tvg-logo="https://img-evg1.tv360.vn/image1/2021/09/07/16/1631007494845/516efb158133_480_270.png" group-title="Kênh VTV Cab", VTVcab 2 - Phim Việt HD
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/348/HLS_Clean_MHL_2s/348.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzM0OC9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5ODEwMjYzNX0.XL0AIxvL2UNg3_3PUw9hOm4XkSDQMP-hmhZsiLEhKy71sk-4KbIM5Yd6K6pb6PAJBYgOhX0BXm-JB-LdH8oeFQ&screen=MHL&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab10 - On Cine HD" tvg-logo="https://img-evg1.tv360.vn/image1/2021/09/07/17/1631009339636/95e9bc61877c_480_270.png" group-title="Kênh VTV Cab", VTVcab10 - On Cine HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/226/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NDEsInVyaSI6Ii9icGstdHYvMjI2L291dHB1dC9pbmRleC5tM3U4In0.qCTNfpKQGv_g0G7dIpycVxavkB3-ZadXpPPuaeC7sfY&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab19 – Vie Dramas" tvg-logo="https://img-evg1.tv360.vn/image1/2024/01/03/07/1704241415128/050934936855_480_270.png" group-title="Kênh VTV Cab", VTVcab19 – Vie Dramas
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/339/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NDQsInVyaSI6Ii9icGstdHYvMzM5L291dHB1dC9pbmRleC5tM3U4In0.6eaR1qY8_cz-xmb9_6qjS3tFZBefxFWeUG7uw-eUpic&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 8 Bibi SD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/08/1689731979485/df22eff3c261_480_270.png" group-title="Kênh VTV Cab", VTVcab 8 Bibi SD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/263/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NTAsInVyaSI6Ii9icGstdHYvMjYzL291dHB1dC9pbmRleC5tM3U4In0.gV6518P_-dN09g0dXZvNMT2cHENrzAs3yJkn97bd_-g&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 21- Cartoon Kids HD" tvg-logo="https://img-evg1.tv360.vn/image1/2025/07/21/14/1753083917555/313a5cc8943c_480_270.png" group-title="Kênh VTV Cab", VTVcab 21- Cartoon Kids HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/234/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NTYsInVyaSI6Ii9icGstdHYvMjM0L291dHB1dC9pbmRleC5tM3U4In0.pu3_vrETrrt2Vj9RAlfyMJweOnH0TgutjE9Q9oSEjOk&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="Vtvcab 4 – On Movies" tvg-logo="https://img-evg1.tv360.vn/image1/2023/02/16/16/1676540062912/f21d4df5b545_480_270.png" group-title="Kênh VTV Cab", Vtvcab 4 – On Movies
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/346/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NTksInVyaSI6Ii9icGstdHYvMzQ2L291dHB1dC9pbmRleC5tM3U4In0.r-NspAeA5iqu6TmX03GPUSKOcjFSRA4p3jOt7u-zpQ8&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 5 - E Channel HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/15/1689755306897/935d4d4cde0d_480_270.png" group-title="Kênh VTV Cab", VTVcab 5 - E Channel HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/212/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NjUsInVyaSI6Ii9icGstdHYvMjEyL291dHB1dC9pbmRleC5tM3U4In0.cSzZ0IpnnA7_sE70ViRMUB_AHvZbD3TjFANRi3yy_j0&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 12 - StyleTV HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732221934/7138a2e2ade1_480_270.png" group-title="Kênh VTV Cab", VTVcab 12 - StyleTV HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/219/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NzEsInVyaSI6Ii9icGstdHYvMjE5L291dHB1dC9pbmRleC5tM3U4In0.OjvQBQc1K_sU_jcBVJ2J7s7vT7SJSqUPbbHub0cvT9g&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab15 – On Music" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/20/10/1689822524259/0f3a4d1ebfaf_480_270.png" group-title="Kênh VTV Cab", VTVcab15 – On Music
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/220/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2NzcsInVyaSI6Ii9icGstdHYvMjIwL291dHB1dC9pbmRleC5tM3U4In0.Xi1Gr3yAfu8rqoLv0X7YrqKgWMrxMch9vhOhChiKcms&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="Vtvcab17 – Trending TV" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/16/1689759248732/ebe66c03d7f6_480_270.png" group-title="Kênh VTV Cab", Vtvcab17 – Trending TV
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/350/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2ODAsInVyaSI6Ii9icGstdHYvMzUwL291dHB1dC9pbmRleC5tM3U4In0.gYet6g-eHOxNA6R2i-gaAyuZZ0X_ME5B82mwXA8LL1E&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 20 - V Family HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732486538/904f55c861b5_480_270.png" group-title="Kênh VTV Cab", VTVcab 20 - V Family HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/351/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2ODYsInVyaSI6Ii9icGstdHYvMzUxL291dHB1dC9pbmRleC5tM3U4In0.7f8rrh7o-ybeQt4r6cSKAE_ntxmdQ_YK9fXPSCwqpLA&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 22 - Life TV HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732652862/f124f55c3587_480_270.png" group-title="Kênh VTV Cab", VTVcab 22 - Life TV HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/347/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2OTIsInVyaSI6Ii9icGstdHYvMzQ3L291dHB1dC9pbmRleC5tM3U4In0.kDYFn1MnjekXCsGeavUSD615HkuLHHtiiC2lky8srt4&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="VTVcab 9 - InfoTV HD" tvg-logo="https://img-evg1.tv360.vn/image1/2023/07/19/09/1689732099410/a13853e5de55_480_270.png" group-title="Kênh VTV Cab", VTVcab 9 - InfoTV HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/349/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI2OTgsInVyaSI6Ii9icGstdHYvMzQ5L291dHB1dC9pbmRleC5tM3U4In0.fZ7vs_d2of3Xr3Pf_PyMv1oIWOKGNx8I4DNXdh_pSGU&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="O2TV" tvg-logo="https://img-evg1.tv360.vn/image1/2024/08/06/23/1722961565788/ba3ae8e7865d_480_270.png" group-title="Kênh VTV Cab", O2TV
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/218/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDI3MDEsInVyaSI6Ii9icGstdHYvMjE4L291dHB1dC9pbmRleC5tM3U4In0.IFLGo84UOmc53GVzJxgG7FVNAR4uwVJcn5oowCYP484&minrate=0&maxrate=12000000&uid=113.161.134.128
 #EXTINF:-1 tvg-id="HTV1" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTV1
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/441/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQ0MS9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5ODEwMTg3OX0.JyiLDtg-zNjSaVZbMLMjjCB-H0VnfeoP-GOJRhEZXh9QvrQbdI3QldrsugXL-hdVt-r7zEFqX-ARHnm3zm44Xw&screen=MHL&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTV2" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTV2
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/54/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzU0L0hMU19DbGVhbl9NSExfMnMvIiwiZXhwIjoxNzk4MTAxODg1fQ.GEOyQI9OTIFkOnZ5Q92Ov5BW9wrqANfhuLnwDxtYFlt8u95nBBgavOCzRsXhJwV_zE7HPlemjYw4v9mlfNCByQ&screen=MHL&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTV3" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTV3
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/442/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE4ODgsInVyaSI6Ii9icGstdHYvNDQyL291dHB1dC9pbmRleC5tM3U4In0.bTNgKtJ2JPIJO8wr7LhP_lcpu8p9DioVvSv4Pi2EZ_s&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTV4" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTV4
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/443443/HLS_Clean_MHL_4s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQ0MzQ0My9ITFNfQ2xlYW5fTUhMXzRzLyIsImV4cCI6MTc5ODEwMTg5N30.KAIcGzCPVwKm2WFMsWAilzKpHGwmaXkyn04dfajwAUdJ98fxmNOwW1D8v082AmPevkydjugw8Y55feu5-YLQAQ&screen=MHL&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTV7 HD" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTV7 HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/157/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE5MDAsInVyaSI6Ii9icGstdHYvMTU3L291dHB1dC9pbmRleC5tM3U4In0.TMY8CzKuybQ8YgHMLog4dE98ygB9Er26IQ6aVYG03dY&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTV9 HD" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTV9 HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/158/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE5MTIsInVyaSI6Ii9icGstdHYvMTU4L291dHB1dC9pbmRleC5tM3U4In0.EShiL2RzI4a40BU4qLHR_5RUv-g5DMwr2KYqFqjZHgk&minrate=0&maxrate=12000000&uid=42.118.147.247
+#EXTINF:-1 tvg-id="HTV Thể Thao" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTV Thể Thao
+# Lỗi: Lỗi toàn tập | Link test: https://tv360.vn/tv/htv-the-thao?ch=195&col=5&sect=LIVE&page=home_live
 #EXTINF:-1 tvg-id="HTVC gia đình" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTVC gia đình
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/398/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzM5OC9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5ODEwMTk4NH0.Rt-7ZJuTVKxqSNsk8TegeBkRdlgT9C9VLPMN7Qu8Vbx5Mpsb086oi2ihplNk_n4eMTkgKqs7VCsxtv2_2KV33w&screen=MHL&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTVC phụ Nữ" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTVC phụ Nữ
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/420/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQyMC9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5ODEwMTk5MH0.Y0tl7PV6jwpKaVYFlUrfBHZpYTGf0RniVJ-SaCrK4H78sZLWGdZpG0RE6FZBdh4qpJxGRTlN4_EGHMUtLRze0w&screen=MHL&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTVC thuần việt" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTVC thuần việt
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/160/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE5OTYsInVyaSI6Ii9icGstdHYvMTYwL291dHB1dC9pbmRleC5tM3U4In0.aMtdyhfv49mGt2gfLw_gSefuf2TYNap-TIdOhlCGJpg&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTVC phim truyện HD" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTVC phim truyện HD
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/159/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDIwMDIsInVyaSI6Ii9icGstdHYvMTU5L291dHB1dC9pbmRleC5tM3U4In0.ugyprumTMvXE5qCl-SuisOycurW_cdnlIiifLt_FHIY&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="HTVC+ Channel B" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTVC+ Channel B
-# Lỗi: None | Link test: 
-#EXTINF:-1 tvg-id="HTVC du lịch & cuộc sống" tvg-logo="https://img-evg1.tv360.vn/image1/2020/12/25/08/1608860643587/bb01290ccde1_480_270.png" group-title="Kênh HTV", HTVC du lịch & cuộc sống
-# Lỗi: None | Link test: 
-#EXTINF:-1 tvg-id="An Viên HD" tvg-logo="https://img-evg1.tv360.vn/image1/2026/04/19/17/1776592892204/faf411a67b05_480_270.png" group-title="Kênh HTV", An Viên HD
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/419/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzQxOS9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5ODEwMjAwOH0.UIzc3yvbkF6CqKV4M4Z4P2QHX3ts0WuYqX63KizL2EG6IhAjKj7RTovaf4gldoNjpmlBNolkxc5hpGVgSSq2Pw&screen=MHL&uid=42.118.147.247
+#EXTINF:-1 tvg-id="HTVC du lịch & cuộc sống" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", HTVC du lịch & cuộc sống
+https://rr1-ateme.tv360.vn/live/eds/399/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzM5OS9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5ODEwMjAxNH0.SZ-J5oLbcLRCJnDy66ErpmBeeyNFD1FBJMP8S2nFz1gsSppYxij928hrW-LNNPlKEoBbDDBabV1YgYm2GIGvmA&screen=MHL&uid=42.118.147.247
+#EXTINF:-1 tvg-id="An Viên HD" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh HTV", An Viên HD
+https://fo-hlc.tv360.vn/bpk-tv/246/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDIwMjAsInVyaSI6Ii9icGstdHYvMjQ2L291dHB1dC9pbmRleC5tM3U4In0.QeffR9a0by2bzkkdayAYIkQwZYQ4SJleuhAEQywDF9M&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="Vĩnh Long 1" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh Vĩnh Long", Vĩnh Long 1
-# Lỗi: None | Link test: 
+https://rr1-ateme.tv360.vn/live/eds/252/HLS_Clean_MHL_2s/index.m3u8?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvZWRzLzI1Mi9ITFNfQ2xlYW5fTUhMXzJzLyIsImV4cCI6MTc5ODEwMTgzMX0.7OXerq-4cRq-4n4ETDQLbSh_3fm_iTB2EQzM6ixinv6pzlS0EAhNHDt4bu3cQkulTm-LLkziA23STf4xT0v5ig&screen=MHL&uid=42.118.147.247
 #EXTINF:-1 tvg-id="Vĩnh Long 2" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh Vĩnh Long", Vĩnh Long 2
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/249/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE4NDMsInVyaSI6Ii9icGstdHYvMjQ5L291dHB1dC9pbmRleC5tM3U4In0.JnBig_s6jlKVqClds-4OMAMKT6dpjrPUnB6kjmF7PnM&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="Vĩnh Long 3" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh Vĩnh Long", Vĩnh Long 3
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/250/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE4NjEsInVyaSI6Ii9icGstdHYvMjUwL291dHB1dC9pbmRleC5tM3U4In0.VX0IRYh72rt_BxPX9OT6dVJcSKB87XClY0r2yAcgRCk&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="Vĩnh Long 4" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh Vĩnh Long", Vĩnh Long 4
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/251/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE4NjcsInVyaSI6Ii9icGstdHYvMjUxL291dHB1dC9pbmRleC5tM3U4In0.Sq_n9UzQrr6tYkR-pKEACrmDHo9graxCxnnu-vQpGRU&minrate=0&maxrate=12000000&uid=42.118.147.247
 #EXTINF:-1 tvg-id="Vĩnh Long 5" tvg-logo="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" group-title="Kênh Vĩnh Long", Vĩnh Long 5
-# Lỗi: None | Link test: 
+https://fo-hlc.tv360.vn/bpk-tv/423/output/index.m3u8?auth=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtZXRob2QiOiJHRVQiLCJleHAiOjE3OTgxMDE4NzMsInVyaSI6Ii9icGstdHYvNDIzL291dHB1dC9pbmRleC5tM3U4In0.U9OLRSmx69TsVwGg4tgfqHiCxFvlLbWZvkGH-MtU5H4&minrate=0&maxrate=12000000&uid=42.118.147.247
